@@ -10,6 +10,7 @@ body {
 footer {
   margin-top: 40px;
   color: #555;
+  font-size: 14px;
 }
 @media (max-width: 600px) {
   .menu {
